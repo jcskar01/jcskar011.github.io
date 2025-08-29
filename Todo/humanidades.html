@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ciencias y Humanidades - Instituto Franklin Delano Roosevelt</title>
+  <link rel="icon" href="img/fdrlog1-removebg-preview.png" type="image/png">
+  <link rel="stylesheet" href="fdr.css">
+</head>
+<body>
+  <header class="fade-in">
+    <h1>Ciencias y Humanidades</h1>
+    <p>Instituto Franklin Delano Roosevelt - Puerto Cortés, Honduras</p>
+  </header>
+
+  <nav class="slide-in">
+    <ul>
+      <li><a href="../index.html">Inicio</a></li>
+      <li><a href="informatica.html">Informática</a></li>
+      
+      <li><a href="administracion.html">Administración de Empresas</a></li>
+      <li><a href="Contaduria y Finanzas.html">Contaduría y Finanzas</a></li>
+      <li><a href="robotica.html">Robótica</a></li>
+      <li><a href="banca.html">Banca y Finanzas</a></li>
+      <li><a href="hotelera.html">Hotelería y Turismo</a></li>
+      <li><a href="maritimo.html">Marítimo Portuario</a></li>
+      <li><a href="construcciones.html">Construcciones Metálicas</a></li>
+      <li><a href="isemed.html">Modalidad ISEMED</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="fade-in">
+      <h2>¿Qué es Ciencias y Humanidades?</h2>
+      <p>Esta carrera ofrece una formación integral en áreas como filosofía, literatura, historia, sociología y comunicación. Está orientada a estudiantes que desean continuar estudios universitarios en campos sociales, educativos o culturales.</p>
+      <img src="../img/humanidades1.jpg" alt="Estudiantes en clase de humanidades" class="img-animada" style="width: 100%; margin-top: 20px;">
+    </section>
+
+
+    <div class="separador">
+      <hr class="separador-linea">
+      <span class="separador-circulo"></span>
+      <hr class="separador-linea">
+    </div>
+
+   
+    <section class="fade-in">
+      <h2>Asignaturas de la carrera</h2>
+      <ul>
+        <li>Filosofía</li>
+        <li>Psicología</li>
+        <li>Historia de Honduras</li>
+        <li>Literatura</li>
+        <li>Comunicación Oral y Escrita</li>
+        <li>Sociología</li>
+      </ul>
+      <img src="../img/humanidades3.jpg" alt="Actividades culturales" class="img-animada" style="width: 100%; margin-top: 20px;">
+    </section>
+  </main>
+
+  <footer class="fade-in">
+    <p>&copy; 2025 Instituto Franklin Delano Roosevelt - Todos los derechos reservados</p>
+  </footer>
+
+  <!-- Lightbox -->
+  <div id="lightbox" onclick="cerrarLightbox()">
+    <img id="lightbox-img" src="" alt="Imagen ampliada">
+  </div>
+
+  <script>
+    function abrirLightbox(src) {
+      document.getElementById("lightbox-img").src = src;
+      document.getElementById("lightbox").style.display = "flex";
+    }
+
+    function cerrarLightbox() {
+      document.getElementById("lightbox").style.display = "none";
+    }
+  </script>
+</body>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</html>
